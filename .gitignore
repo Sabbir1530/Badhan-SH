@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+.env.*
+config/secrets.php
+
+# Composer
+/vendor/
+composer.phar
+
+# Logs
+/logs/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

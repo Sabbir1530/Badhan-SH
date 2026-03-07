@@ -1,0 +1,22 @@
+# ============================================================
+# Badhan – Root .htaccess
+# Protects sensitive files from direct browser access
+# ============================================================
+
+# Block access to dotfiles (.env, .gitignore, etc.)
+<FilesMatch "^\.">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# Block access to Composer files
+<FilesMatch "^(composer\.(json|lock|phar))$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# Block access to log files and SQL schema
+<FilesMatch "\.(log|sql)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
