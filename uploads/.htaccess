@@ -1,1 +1,14 @@
+# Deny all direct access to uploaded files
+# Files should only be served through PHP download scripts
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule .* - [F,L]
+</IfModule>
+
+# Fallback if mod_rewrite is not available
+<IfModule !mod_rewrite.c>
+    Order deny,allow
+    Deny from all
+</IfModule>
 
