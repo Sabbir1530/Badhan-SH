@@ -1,1 +1,242 @@
+/* ================================================================
+ * Badhan – Component Styles
+ * Forms, Buttons, and UI Components
+ * ================================================================ */
+
+/* ── Forms ────────────────────────────────────────────────── */
+.auth-form,
+.form-standard {
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 16px;
+    flex: 1;
+}
+
+.form-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.form-row .form-group { min-width: 0; }
+
+label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    color: var(--secondary);
+}
+
+.required { color: var(--danger); }
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="datetime-local"],
+input[type="file"],
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    font-family: inherit;
+    color: var(--text);
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    transition: var(--transition);
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.12);
+}
+
+input[type="file"] {
+    padding: 8px;
+    cursor: pointer;
+}
+
+textarea { resize: vertical; min-height: 80px; }
+
+.input-readonly {
+    background: var(--gray-lighter);
+    cursor: not-allowed;
+}
+
+.form-hint {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.form-actions-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.checkbox-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+.link-muted {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+.link-muted:hover { color: var(--primary); }
+
+/* OTP Input */
+.otp-input {
+    text-align: center;
+    font-size: 1.8rem;
+    letter-spacing: 10px;
+    font-weight: 700;
+    padding: 15px;
+}
+
+/* Fieldsets */
+fieldset {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--primary);
+    padding: 0 8px;
+}
+
+/* Select small */
+.select-sm {
+    padding: 4px 8px;
+    font-size: 0.8rem;
+    width: auto;
+    display: inline-block;
+    border-radius: var(--radius-sm);
+}
+
+/* ── Buttons ──────────────────────────────────────────────── */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    font-family: inherit;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: var(--transition);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+.btn-primary:hover { background: var(--primary-dark); color: var(--white); }
+
+.btn-success {
+    background: var(--success);
+    color: var(--white);
+    border-color: var(--success);
+}
+.btn-success:hover { background: #219a52; color: var(--white); }
+
+.btn-outline {
+    background: transparent;
+    color: var(--primary);
+    border-color: var(--primary);
+}
+.btn-outline:hover { background: var(--primary); color: var(--white); }
+
+.btn-block { width: 100%; }
+
+.btn-sm { padding: 6px 14px; font-size: 0.82rem; }
+.btn-xs { padding: 4px 10px; font-size: 0.75rem; }
+
+.btn-danger {
+    background: var(--danger);
+    color: var(--white);
+}
+.btn-danger:hover { background: #c0392b; color: var(--white); }
+
+/* ── Horizontal Rule ──────────────────────────────────────── */
+hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 12px 0;
+}
+
+/* ── Blood Donation Information Grid ─────────────────────── */
+.donation-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+}
+.donation-info-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    transition: box-shadow 0.2s;
+}
+.donation-info-card:hover {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+.donation-info-card h4 {
+    margin: 0 0 10px;
+    font-size: 1rem;
+}
+.donation-info-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.donation-info-card ul li {
+    padding: 4px 0;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #f0f0f0;
+}
+.donation-info-card ul li:last-child {
+    border-bottom: none;
+}
 
